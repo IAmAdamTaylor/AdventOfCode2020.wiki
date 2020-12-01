@@ -30,3 +30,5 @@ Trying this with a few other targets and a pen and paper to keep track of each i
 This will always get you to the result in a much shorter number of steps, at maximum the number of items in the array which is O(n) (I think!)
 
 If I had to guess this algorithm probably already has a name somewhere, but it was interesting to discover and code it myself.
+
+[View my solution](https://github.com/IAmAdamTaylor/AdventOfCode2020/blob/main/solutions/day1-part1.js)
