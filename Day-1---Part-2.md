@@ -1,4 +1,4 @@
-Day 1 Part 2's challenge is very similar to Part 1, but instead of finding the 2 numbers that add up to 2020, we now need to find the **3 numbers** that add up to 2020.
+Day 1 Part 2's challenge is very similar to Part 1, but instead of finding the 2 numbers that add up to 2020, we now need to find the **3 numbers** that add up to 2020 and then multiply them all together.
 
 I tried adapting my [previous solution](https://github.com/IAmAdamTaylor/AdventOfCode2020/wiki/Day-1---Part-1) using indexes to work with this problem but I found it quite hard to do.
 
