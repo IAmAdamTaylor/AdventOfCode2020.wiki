@@ -22,4 +22,6 @@ The algorithm then becomes:
 
 This should run for a maximum of twice the length of the list which is again O(n) - it scales proportionally as the amount of items increases.
 
+[View my solution](https://github.com/IAmAdamTaylor/AdventOfCode2020/blob/main/solutions/day1-part2.js)
+
 Looking forward to day 2!
