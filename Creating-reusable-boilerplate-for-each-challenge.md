@@ -1,5 +1,3 @@
-Welcome!
-
 For each day of Advent of Code you are given an input string and the challenge is to use a program to generate a specific output from it. Entering that output into the website will unlock the next part of the challenge and reward you with a star. Each day is split into 2 parts - both share the same input and the second usually expands on the previous solution, asking for something similar but more complex.
 
 Because of this I wanted to build a set of functions that I could use throughout the challenges to read in an input and start solving as quickly as possible.
