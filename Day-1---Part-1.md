@@ -23,9 +23,10 @@ Since the array is sorted and contains no numbers above the target, we can be ce
 Trying this with a few other targets and a pen and paper to keep track of each iteration, led me to this algorithm:
 1. Let i = 0, j = input length - 1
 1. Get the numbers at indexes i and j and add them together
-1. If the result is less than the target, add 1 to i and repeat from step 2
-1. If the result is greater than the target, subtract 1 from j and repeat from step 2
-1. Stop when the result is equal to the target
+1. If the result equals the target, then stop
+1. If the result is less than the target, increment i
+1. If the result is greater than the target, decrement j.
+1. Go to step 2
 
 Explained, this algorithm starts with the lowest and highest numbers in the list. It then whittles them down sequentially by moving the sum closer to, or further away from, the target by adjusting the indexes it is checking. Moving i up 1 index will always result in a larger sum, and similarly, moving j down 1 index will always result in a lower sum. By repeating this process, we effectively oscillate either side of the target until the solution is reached. We never need to backtrack and check a number previously considered because that will always give a result that is further away from the target.
 
