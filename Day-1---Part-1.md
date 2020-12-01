@@ -13,7 +13,7 @@ forEach i in input:
 
 This would produce an answer and would be relatively easy to code. However, it is not efficient, possibly requiring many passes through the whole input array. It would also check each number twice, first as a + b then again as b + a.  I'm not great with Big O notation, but I think this solution would be O(n^2).
 
-In search of a more efficient answer, I tried writing out a short string of random numbers:
+In search of a more efficient answer, I tried writing out a short string of random numbers:  
 1, 6, 8, 10, 14, 15, 20, 27
 
 Using this smaller list I tried to find the 2 numbers that would add up to 30, in this case 10 + 20.
