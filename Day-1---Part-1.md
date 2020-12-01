@@ -28,7 +28,7 @@ Trying this with a few other targets and a pen and paper to keep track of each i
 1. If the result is greater than the target, decrement j.
 1. Go to step 2
 
-Explained, this algorithm starts with the lowest and highest numbers in the list. It then whittles them down sequentially by moving the sum closer to, or further away from, the target by adjusting the indexes it is checking. Moving i up 1 index will always result in a larger sum, and similarly, moving j down 1 index will always result in a lower sum. By repeating this process, we effectively oscillate either side of the target until the solution is reached. We never need to backtrack and check a number previously considered because that will always give a result that is further away from the target.
+Explained, this algorithm starts with the lowest and highest numbers in the list. It then whittles them down sequentially by moving the sum closer to, or further away from, the target by adjusting the indexes it is checking. Incrementing i will always result in a larger sum, and similarly, decrementing j will always result in a lower sum. By repeating this process, we effectively oscillate either side of the target until we reach it. We never need to backtrack and check a number previously considered because that will always give a result that is further away from the target.
 
 The maximum number of times this will need to run is equal to the number of items in the array, therefore it is O(n) (I think!)
 
