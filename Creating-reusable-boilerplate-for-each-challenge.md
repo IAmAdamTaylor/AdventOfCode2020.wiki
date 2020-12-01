@@ -11,4 +11,7 @@ The first step is to create functions that can understand this structure and all
 
 From previous years, I know that the inputs are either a single line which is mappable to a string, or multiple lines which are mappable to an array. Sometimes these inputs might need to be transformed to make solving easier - for example, a challenge where every 3 lines of the input represented a group. Transforming this input into these groups needed to be done before any solving, so for that reason my read file function should accept an optional function argument that will run this transform.
 
+[See my boilerplate function here](https://github.com/IAmAdamTaylor/AdventOfCode2020/blob/main/imports/readFiles.js)
+
+(At the moment only the one function is needed, but this file can continue to grow and expand as needed)
 
