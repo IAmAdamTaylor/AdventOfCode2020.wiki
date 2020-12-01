@@ -4,7 +4,7 @@ Because of this I wanted to build a set of functions that I could use throughout
 
 This repository is set up with the following folders:
 * imports: General purpose functions that can be imported and used by solutions
-* inputs: The input strings given by the Advent of Code website, , named 'dayX-partX.txt'
+* inputs: The input strings given by the Advent of Code website, , named 'dayX.txt'
 * solutions: My coded solution to each challenge, named 'dayX-partX.js'
 
 The first step is to create functions that can understand this structure and allow me to import a particular challenges input.txt file into the solution.js file as the contents of a variable.
