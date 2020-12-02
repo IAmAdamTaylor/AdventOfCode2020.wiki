@@ -20,6 +20,6 @@ This lets us simplify our condition to:
 entry.min == entry.char ^ entry.max == entry.char
 ```
 
-It will only return true when exactly one of the equality statements returns true, precisely what we want for our answer.
+It will only return true when one and only one of the equality statements returns true, exactly what we want for our answer.
 
 [View my solution](https://github.com/IAmAdamTaylor/AdventOfCode2020/blob/main/solutions/day2-part2.js)
