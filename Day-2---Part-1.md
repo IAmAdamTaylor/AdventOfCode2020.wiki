@@ -13,7 +13,7 @@ where the first part (1-3) indicates the minimum and maximum times the second pa
 
 This looks like a perfect job for RegEx.
 
-For those who aren't aware regular expressions (RegEx for short) allow us to check if a string matches a given pattern. We can also use capturing groups to pull out, and store, specific parts of a string. RegEx always start and end with a delimiter character, usually a forward slash, although this isn't necessary. Sometimes it can be beneficial to use a different delimiter, such as a hash (#) or a tilde (~) to avoid having to escape the character when it appears in the pattern - when writing a pattern that matches a URL for example, it can be annoying to escape each forward slash (\/).
+For those who aren't aware regular expressions (RegEx for short) allow us to check if a string matches a given pattern. We can also use capturing groups to pull out, and store, specific parts of a string. Regexes always start and end with a delimiter character, usually a forward slash, although this isn't necessary. Sometimes it can be beneficial to use a different delimiter, such as a hash (#) or a tilde (~) to avoid having to escape the character when it appears in the pattern - when writing a pattern that matches a URL for example, it can be annoying to escape each forward slash (\/).
 
 Most programming languages provide functions for using RegEx as standard. In JavaScript, when writing a regex literal, you don't use quotation marks like you would for a string. You can also use [a constructor function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `new RegExp()` which can be useful when creating a dynamic pattern.
 
@@ -71,11 +71,17 @@ This pattern can be used to transform the input array into usable `entry` object
 
 Then with the transformed input, we can write a function that takes that data structure and returns if it is valid or not. This validity function will also use a RegEx, in this case a dynamically created RegEx. I'm also using a [template literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) to make constructing the string easier.
 
+Initially I wrote my validity function using RegEx as well, in this case a dynamically created RegEx. I also used a [template literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) to make constructing the string easier.
+
 ```js
 let pattern = new RegExp(`${entry.char}{${entry.min},${entry.max}}`);
 //  pattern = /a{1,3}/;
 ```
 
+However, this function has a flaw which I didn't consider. It only returns true if the `entry.char` letters are all grouped together. testing our above example against `abcdeaa` should return true - there are between 1 and 3 'a's in the string but this pattern will not match that.
+
+Because of this, I needed to go a different route and get the count of how many times the character appears in the password string, regardless of position. I went with a tried and true method - remove all instances of the character from the string and then compare the length of the new string with the original one. The difference is the number of times that characters appears in the original string. Finally, we can check if that number is between our min and max values.
+
 We can now use that function with a `filter()` call to remove any non-valid passwords and then output `.length` on the resulting array to get our answer.
 
-[View my solution]()
+[View my solution](https://github.com/IAmAdamTaylor/AdventOfCode2020/blob/main/solutions/day2-part1.js)
