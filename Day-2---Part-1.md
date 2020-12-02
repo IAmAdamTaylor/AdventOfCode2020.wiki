@@ -15,7 +15,7 @@ This looks like a perfect job for RegEx.
 
 For those who aren't familiar with them, regular expressions (RegEx for short) allow us to check if a string matches a given pattern. We can also use capturing groups to pull out, and store, specific parts of a string. Regexes always start and end with a delimiter character, usually a forward slash, although this isn't necessary. Sometimes it can be beneficial to use a different delimiter, such as a hash (#) or a tilde (~) to avoid having to escape the character when it appears in the pattern - when writing a pattern that matches a URL for example, it can be annoying to escape each forward slash (\\/).
 
-Most programming languages provide functions for using RegEx as standard. In JavaScript, when writing a regex literal, you don't use quotation marks like you would for a string. You can also use [a constructor function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `new RegExp()` which can be useful when creating a dynamic pattern.
+Most programming languages provide functions for using RegEx as standard. In JavaScript, when writing a regex literal, you don't use quotation marks, like you would for a string. You can also use [a constructor function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) `new RegExp()` which can be useful when creating a dynamic pattern.
 
 ```js
 // match any 3 letter word, lowercase only
