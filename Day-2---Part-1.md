@@ -69,7 +69,7 @@ This pattern can be used to transform the input array into usable `entry` object
 }
 ```
 
-Then with the transformed input, we can write a function that takes that data structure and returns if it is valid or not. This validity function will also use a RegEx, in this case a dynamically created RegEx. I'm also using a [template literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) to make constructing the string easier.
+Then with the transformed input, we can write a function that takes that data structure and returns if it is valid or not.
 
 Initially I wrote my validity function using RegEx as well, in this case a dynamically created RegEx. I also used a [template literal](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) to make constructing the string easier.
 
