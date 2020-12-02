@@ -80,7 +80,7 @@ let pattern = new RegExp(`${entry.char}{${entry.min},${entry.max}}`);
 
 However, this function has a flaw which I didn't consider. It only returns true if the `entry.char` letters are all grouped together. testing our above example against `abcdeaa` should return true - there are between 1 and 3 'a's in the string but this pattern will not match that.
 
-Because of this, I needed to go a different route and get the count of how many times the character appears in the password string, regardless of position. I went with a tried and true method - remove all instances of the character from the string and then compare the length of the new string with the original one. The difference is the number of times that characters appears in the original string. Finally, we can check if that number is between our min and max values.
+Because of this, I needed to go a different route and get the count of how many times the character appears in the password string, regardless of position. I went with a tried and true method - remove all instances of the character from the string and then compare the length of the new string with the original one. The difference is the number of times that characters appears in the original string. Finally, we can check if that difference is between our min and max values.
 
 We can now use that function with a `filter()` call to remove any non-valid passwords and then output `.length` on the resulting array to get our answer.
 
