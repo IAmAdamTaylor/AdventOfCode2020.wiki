@@ -39,7 +39,7 @@ console.log( matches[2] ); // dog
 A useful tool, and one that I'll be using while coding this solution, is [regexr.com](https://regexr.com/). You can enter a pattern at the top and text you want to match below and the site will show you the matches in real time as it finds them. It also has a cheatsheet of expressions, an explanation/breakdown of what the current regex is doing step by step and a handy hover state that will explain a single part of a regex by hovering over it in the top bar.
 
 With this understanding, we can use a pattern to match and capture the parts of the password string we're interested in.  
-[View it on regexr.com](regexr.com/5hfa1)
+[View it on regexr.com](https://regexr.com/5hfa1)
 
 ```
 ^(\d+)-(\d+)\s([a-z]{1}):\s([a-z]+)$
